@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+body{
+    margin:30px;
+    padding: 10px;
+}
+.card-holder{
+    background-color: black;
+    height:100%;
+}
+.wings{
+    height:50vh;
+    display:flex;
+    flex-direction:row;
+    justify-content:flex-start;
+    background-color:#e6f6ff;
+    border-radius: 20px;
+    margin:10px;
+}
+.wings1{
+    height:36vh;
+    display:flex;
+    flex-direction:row;
+    justify-content:flex-start;
+    background-color:black;
+    border-radius: 20px;
+    margin:10px;
+}
+.header{
+    color:white;
+    margin:10px;
+}
+.book-details{
+    position:relative;
+    top:30px;
+    left:30px;
+    width:100%;
+    margin:0;
+}
+.book-details1{
+    position:relative;
+    top:30px;
+    left:15px;
+    width:100%;
+    margin:0;
+}
+.book-title{
+    font-family:Bree-Serif;
+    color:#2a7fc0;
+    font-weight:bold;
+    font-size:30px;
+    display: inline-block;
+
+}
+
+.book-description{
+   font-family:Bree-Serif;
+   font-weight:bold;
+   color:black;
+   font-size: 25px;
+}
+.book-author{
+    font-family:Roboto;
+    color:#2a7fc0;
+    font-weight:bold;
+}
+
+.button{
+    margin-top:40px;
+    padding:10px 20px;
+    background-color:rgb(6, 6, 253);
+    color:white;
+    border:none;
+    border-radius:10px;
+    text-decoration:none;
+    display:inline-block;
+}
+.head{
+    color:white;
+    margin:10px;
+}
+.book-title1{
+    font-family:Bree-Serif;
+    color:white;
+    font-weight:bold;
+    font-size:25px;
+    margin-top:-22px;
+
+}
+
+.book-description1{
+   font-family:Bree-Serif;
+   font-weight:bold;
+   color:white;
+   font-family:27px;
+   margin-top:22px;
+}
+.book-author1{
+    font-family:Roboto;
+    color:white;
+    font-weight:bold;
+    margin-top:-12px;
+}
+.book-image1{
+    height:240px;
+    width:150px;
+    margin:5px;
+}
+
+
